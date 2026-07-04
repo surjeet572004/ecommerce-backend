@@ -1,3 +1,4 @@
+
 # 🛒 ShopEase — E-Commerce Backend
 
 ![Java](https://img.shields.io/badge/Java-21-orange)
@@ -105,3 +106,6 @@ with Spring Boot, Java 21, MySQL and JWT Security.
 
 ## 🔗 Frontend Repository
 [ShopEase Frontend](https://github.com/YOUR_USERNAME/ecommerce-frontend)
+=======
+# ecommerce-backend
+This is a ecommerce backend service...
